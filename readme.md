@@ -300,13 +300,20 @@ Created by [Bo Zimmerman](http://www.zimmers.net/) in 2000, created 100% in Java
 
 - [Web](http://www.coffeemud.org/), [Github project](https://github.com/bozimmerman/CoffeeMud).
 
-### Old games and drivers reconstructed with the help of AI
+### Old games reconstructed or ported with the help of AI
 
-#### Legends of Future Past
+Historical MUDs brought back to life with the help of AI tools, listed apart from the original families above: these are new implementations, not the historical code. Two methods are distinguished: a **reconstruction** rebuilds a game whose original source was lost, from whatever survived (scripts, manuals, logs); a **port** rewrites a game whose original source survives, aiming to reproduce its behavior. Entries must refer to a verifiable historical game, aim to be faithful to it (not merely "inspired by" it), and be playable or have public source code.
 
-Originally created by [Jon Radoff](https://en.wikipedia.org/wiki/Jon_Radoff) in 1992, one of the earliest commercial MUDs. Ran on CompuServe and the early internet until 1999. Won Computer Gaming World's 1993 Special Award for Artistic Excellence. The original engine source code was lost, but the game was reconstructed in 2026 from its original script files using AI (Claude Code). Go backend, React frontend, WebSocket multiplayer. MIT License.
+| Game                   | Original                                                                                   | Method                                                                                                     | Links                                                                                                                                     |
+|------------------------|--------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------|
+| Legends of Future Past | 1992–1999, by [Jon Radoff](https://en.wikipedia.org/wiki/Jon_Radoff) and Angela Bull (NovaLink). Commercial, on CompuServe and later the Internet | Reconstruction (2026): engine source lost, rebuilt from the original script files and documentation [1] | [Play](https://lofp.metavert.io), [jonradoff/lofp](https://github.com/jonradoff/lofp), [Wikipedia](https://en.wikipedia.org/wiki/Legends_of_Future_Past) |
 
-- [Web](https://lofp.metavert.io), [Github project](https://github.com/jonradoff/lofp), [Wikipedia](https://en.wikipedia.org/wiki/Legends_of_Future_Past).
+<details>
+<summary><strong>Notes</strong></summary>
+
+1. One of the earliest commercial MUDs; won the artistic excellence award in Computer Gaming World's 1993 Online Game of the Year competition. Reconstructed by its original author using Claude Code, from the preserved script files, a 1998 GM scripting manual, a 1996 gameplay capture and player documentation. Go backend, React frontend, WebSocket multiplayer. MIT License. See the [Wikipedia article](https://en.wikipedia.org/wiki/Legends_of_Future_Past) and Radoff's essay *Resurrecting a 1992 MUD with Agentic AI* (2026).
+
+</details>
 
 ## Notable running MUDs
 
